@@ -1,0 +1,5 @@
+[
+  {"event_id": "EV-1", "cliente_id": "CLI-01", "accion": "compra", "dispositivo": "mobile", "timestamp": "2026-12-01T10:15:00"},
+  {"event_id": "EV-2", "cliente_id": "CLI-02", "accion": "carrito", "dispositivo": "desktop", "timestamp": "2026-12-01T11:20:00"},
+  {"event_id": "EV-3", "cliente_id": "CLI-04", "accion": "vista_producto", "dispositivo": "tablet", "timestamp": "2026-12-02T09:05:00"}
+]

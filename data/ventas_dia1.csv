@@ -1,0 +1,6 @@
+orden_id,cliente_id,producto,cantidad,precio_unitario,fecha_venta
+ORD-1001,CLI-01,Laptop Pro,1,1200.50,2026-12-01
+ORD-1002,CLI-02,Mouse Inalambrico,2,25.00,2026-12-01
+ORD-1002,CLI-02,Mouse Inalambrico,2,25.00,2026-12-01
+ORD-1003,CLI-03,Monitor 27,1,NULL,2026-12-02
+ORD-1004,CLI-01,Teclado Mecanico,1,85.00,2026-12-02

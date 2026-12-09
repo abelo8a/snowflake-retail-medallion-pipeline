@@ -1,0 +1,3 @@
+orden_id,cliente_id,producto,cantidad,precio_unitario,fecha_venta
+ORD-1003,CLI-03,Monitor 27,1,350.00,2026-12-03
+ORD-1005,CLI-04,Audifonos Bluetooth,2,60.00,2026-12-03
